@@ -227,6 +227,10 @@ ul, ol { list-style: none; }
   font-size: clamp(1.375rem, 3.2vw, 2.25rem); line-height: 1.15; letter-spacing: -0.01em;
   text-wrap: balance; min-width: 0; flex: 1 1 22rem;
 }
+.sign-text { flex: 1 1 22rem; min-width: 0; display: grid; gap: 0.5rem; }
+.sign-text .sign-title { margin: 0; }
+.sign-name { margin: 0; font-size: inherit; font-weight: inherit; color: var(--sign-muted); }
+.sign-sub { margin: 0; max-width: 44rem; color: var(--sign-muted); font-size: clamp(0.9375rem, 1.4vw, 1.125rem); line-height: 1.45; text-wrap: pretty; }
 .transfer { display: flex; align-items: center; gap: 0.625rem; color: var(--sign-muted); }
 .bullet {
   display: inline-grid; place-items: center; flex: none;
@@ -239,6 +243,8 @@ ul, ol { list-style: none; }
 .arrow { font-family: var(--font-display); font-size: 1.25rem; color: var(--sign-fg); }
 
 .intro { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: start; }
+.intro-copy { display: grid; gap: 1em; }
+.intro-copy p { margin: 0; }
 .intro p { max-width: 38rem; font-size: clamp(1.0625rem, 1.6vw, 1.3125rem); line-height: 1.5; }
 .facts { display: grid; gap: 0; border-top: 1px solid var(--line); }
 .facts div { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; border-bottom: 1px solid var(--line); }
@@ -750,7 +756,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="hero">
     <div class="wrap">
       <div class="stage">
-        <h1 class="sr-only">Shivangi Khandelwal</h1>
         <svg class="scene" viewBox="0 -180 1200 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustrated New York skyline with water towers, a yellow taxi and a plane towing a banner that reads 0 to 1">
           <rect class="sky" y="-180" width="1200" height="640"/>
           <circle class="rays" cx="150" cy="-60" r="50"/>
@@ -786,7 +791,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           </g></g>
         </svg>
         <div class="sign">
-          <p class="sign-title">Product designer taking products from zero to one.</p>
+          <div class="sign-text">
+            <h1 class="sign-name mono">Shivangi Khandelwal</h1>
+            <p class="sign-title">Designing clarity into complex systems.</p>
+            <p class="sign-sub">Product designer working across identity, security and enterprise technology &mdash; from zero to one and beyond.</p>
+          </div>
           <div class="transfer mono" aria-label="Based between New Jersey and New York">
             <span class="bullet">NJ</span><span class="arrow" aria-hidden="true">&#8644;</span><span class="bullet">NY</span>
           </div>
@@ -794,13 +803,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
 
       <div class="intro">
-        <p>I&rsquo;m a product designer at 1Kosmos, designing identity verification and sign-in products for enterprise teams. I&rsquo;m good at turning complex systems into tools end users can use easily. I also prototype in code, so ideas get tested early and engineers get something that already works.</p>
+        <div class="intro-copy">
+          <p>I&rsquo;m a product designer at 1Kosmos, building identity, authentication and enterprise products that make complex systems intuitive.</p>
+          <p>My work spans no-code orchestration, data-driven dashboards and secure digital experiences. I work at the intersection of design, product and engineering, translating ambiguous problems into scalable, functional solutions.</p>
+          <p>I also prototype in code to validate ideas early, explore technical possibilities and bridge the gap between design and implementation.</p>
+        </div>
         <dl class="facts mono">
           <div><dt>Now</dt><dd>Product Designer, 1Kosmos</dd></div>
           <div><dt>Field</dt><dd>Identity &amp; access (IAM)</dd></div>
           <div><dt>Based</dt><dd>New York / New Jersey</dd></div>
           <div><dt>Range</dt><dd>Research to shipped build</dd></div>
-          <div><dt>Also</dt><dd>Likes to vibe code</dd></div>
+          <div><dt>Also</dt><dd>Design engineering &amp; AI prototyping</dd></div>
         </dl>
       </div>
     </div>
